@@ -2,6 +2,8 @@
 
 A responsive, multi-page gaming discovery site built for the web development capstone.
 
+**Live website:** https://ace-curry.github.io/arcadia-gaming-hub/
+
 ## Open the site
 
 Open `index.html` in a modern browser. The pages use plain HTML, an external stylesheet, and a shared JavaScript file, so no build step is required.
@@ -23,7 +25,7 @@ Six linked HTML pages share a responsive navigation bar. Each page uses semantic
 
 The project is front-end only. Demo profile, posts, likes, and cart state are stored in the browser with `localStorage`. Contact messages are validated and acknowledged in the page but are not sent. Checkout is a demo and does not accept payment. Real accounts, shared community posts, email delivery, and payments need a secure backend and service credentials before launch.
 
-## Publish
+## Deployment
 
-To put the static site online, upload the project files to a GitHub repository and connect that repository to GitHub Pages, Netlify, or Vercel. For GitHub Pages, use the repository's Pages settings and select the branch containing `index.html`.
+The site is published with GitHub Pages from the `main` branch and served over HTTPS.
 
